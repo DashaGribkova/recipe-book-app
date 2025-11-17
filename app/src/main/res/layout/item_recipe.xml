@@ -38,7 +38,7 @@
             android:id="@+id/recipeTime"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/recipe_time_default"
+            android:text="30 мин"
             android:textSize="14sp"
             android:textColor="#666666"
             android:layout_marginTop="4dp" />

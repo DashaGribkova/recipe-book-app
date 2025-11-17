@@ -33,7 +33,7 @@ class RecipesAdapter(
         val recipe = recipes[position]
 
         holder.title.text = recipe.title
-        holder.time.text = "${recipe.cookingTime} мин, легко"
+        holder.time.text = "${recipe.cookingTime} мин"
 
         loadRecipeImage(holder.image, recipe.imageUri)
 
