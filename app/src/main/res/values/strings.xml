@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Книга рецептов</string>
+
+    <!-- Категории -->
+    <string name="soups">Супы</string>
+    <string name="salads">Салаты</string>
+    <string name="main_dishes">Основное</string>
+    <string name="desserts">Десерты</string>
+    <string name="recent_recipes">Последние рецепты</string>
+
+    <!-- Добавление рецепта -->
+    <string name="add_recipe_description">Добавить новый рецепт</string>
+    <string name="recipe_image_description">Изображение рецепта</string>
+    <string name="recipe_title_default">Название рецепта</string>
+    <string name="recipe_time_default">30 минут, легко</string>
+
+    <!-- Фото -->
+    <string name="recipe_photo_description">Фото рецепта</string>
+    <string name="add_photo">Добавить фото</string>
+    <string name="remove_photo">Удалить фото</string>
+    <string name="choose_photo_source">Выберите источник фото</string>
+    <string name="camera">Камера</string>
+    <string name="gallery">Галерея</string>
+    <string name="cancel">Отмена</string>
+
+    <!-- Форматы -->
+    <string name="ingredient_format">• %s</string>
+    <string name="step_format">%d. %s</string>
+    <string name="recipe_saved">Рецепт \"%s\" сохранен!</string>
+    <string name="recipe_saved_with_photo">Рецепт \"%s\" сохранен! С фото!</string>
+
+    <!-- Для экрана просмотра рецепта -->
+    <string name="back">Назад</string>
+    <string name="start_cooking">Начать готовить</string>
+    <string name="ingredients">Ингредиенты</string>
+    <string name="cooking_steps">Шаги приготовления</string>
+    <string name="cooking_time">Время приготовления</string>
+    <string name="minutes">минут</string>
+
+</resources>
